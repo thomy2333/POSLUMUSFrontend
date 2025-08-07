@@ -5,7 +5,7 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: 'https',
-        hostname: 'poslumus.onrender.com'
+        hostname: "poslumus.onrender.com"
       },
       {
         protocol: 'https',
